@@ -3,9 +3,8 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
-use App\Models\Tiket;
 use Illuminate\Http\Request;
-
+use App\Models\Tiket;
 class TiketController extends Controller
 {
     /**

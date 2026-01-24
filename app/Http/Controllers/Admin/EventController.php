@@ -13,10 +13,10 @@ class EventController extends Controller
      * Display a listing of the resource.
      */
     public function index()
-    {
-        $events = Event::all();
-        return view('admin.event.index', compact('events'));
-    }
+{
+	$events = Event::all();
+	return view('admin.event.index', compact('events'));
+}
 
     /**
      * Show the form for creating a new resource.

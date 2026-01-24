@@ -3,8 +3,8 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
-use App\Models\Kategori;
 use Illuminate\Http\Request;
+use App\Models\Kategori;
 
 class CategoryController extends Controller
 {
@@ -12,10 +12,10 @@ class CategoryController extends Controller
      * Display a listing of the resource.
      */
     public function index()
-    {
+{
 		$categories = Kategori::all();
 		return view('admin.category.index', compact('categories'));
-    }
+}
 
     /**
      * Show the form for creating a new resource.
@@ -44,6 +44,7 @@ class CategoryController extends Controller
 
         return redirect()->route('admin.categories.index')->with('success', 'Kategori berhasil ditambahkan.');
     }
+
 
     /**
      * Display the specified resource.
